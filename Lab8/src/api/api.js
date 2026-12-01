@@ -1,7 +1,7 @@
-const MOCK_SERVER_URL = "https://2ed0ede1-ed65-4a97-870c-896daa36b457.mock.pstmn.io";
+const API_BASE_URL = "http://localhost:3000";
 
 async function request(path, options) {
-  const response = await fetch(`${MOCK_SERVER_URL}${path}`, options);
+  const response = await fetch(`${API_BASE_URL}${path}`, options);
   if (!response.ok) {
     throw new Error(`HTTP ${response.status} on ${options?.method ?? "GET"} ${path}`);
   }
