@@ -116,7 +116,7 @@ curl -X DELETE http://localhost:5000/courses/<id>
 
 ## CI/CD
 
-`.github/workflows/ci.yml` runs on every push and pull request to `main`:
+`.github/workflows/ci.yml` runs on every push and pull request to `main` or `master`:
 
 1. `npm ci`
 2. `npm test`
